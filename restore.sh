@@ -1,10 +1,8 @@
-#!/bin/bash
 
 DIR=$1
 MALICIOUS_DIR=$2
 
 while true; do
-    # Check if the folder is empty
     if [ -z "$(ls -A "$MALICIOUS_DIR" 2>/dev/null)" ]; then
         echo "No malicious files to review."
         break
