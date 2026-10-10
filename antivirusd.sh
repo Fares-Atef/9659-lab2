@@ -29,7 +29,6 @@ while true; do
     
     ls -l "$DIR" > directory-info.new
     
-    # Compare the old state with the new state
     if ! cmp -s directory-info.last directory-info.new; then
         scan_dir
         cp directory-info.new directory-info.last
